@@ -1,0 +1,5 @@
+{
+  "name": "VisualStory",
+  "description": "A powerful storytelling companion that transforms text narratives into consistent visual storyboards using Gemini 2.5 and 3. Generate characters, styles, and sequential illustrations that maintain visual continuity.",
+  "requestFramePermissions": []
+}
